@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "target": "ES6",
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "lib/utils.js", "hooks/use-mobile.js", "hooks/use-toast.js", "contexts/language-context.jsx", "components/admin/admin-dashboard.jsx", "components/admin/admin-header.jsx", "components/admin/admin-sidebar.jsx", "components/admin/analytics-page.jsx", "components/admin/blog-management.jsx", "components/admin/car-management.jsx", "components/auth/auth-provider.jsx", "components/ai-car-finder.jsx", "components/auth/login-form.jsx", "components/auth/protected-route.jsx", "components/auth/role-guard.jsx", "components/admin/company-management.jsx", "components/admin/museum-management.jsx", "components/admin/user-management.jsx", "app/admin/analytics/loading.jsx", "app/admin/analytics/page.jsx", "app/admin/blog/page.jsx", "app/admin/cars/page.jsx", "app/admin/companies/page.jsx", "app/admin/login/page.jsx", "app/admin/museum/page.jsx", "app/admin/users/page.jsx", "app/admin/layout.jsx", "app/admin/page.jsx", "app/api/chat/route.js", "app/blog/loading.jsx", "app/blog/page.jsx", "app/cars/[id]/page.jsx", "app/cars/page.jsx", "app/test-drive/page.jsx", "app/layout.jsx", "app/loading.jsx", "app/page.jsx", "components/cars/car-details-page.jsx", "components/cars/cars-listing-page.jsx", "components/test-drive/test-drive-page.jsx", "components/ui/accordion.jsx", "components/ui/alert-dialog.jsx", "components/ui/alert.jsx", "components/ui/aspect-ratio.jsx", "components/ui/avatar.jsx", "components/ui/badge.jsx", "components/ui/breadcrumb.jsx", "components/ui/button.jsx", "components/ui/calendar.jsx", "components/ui/card.jsx", "components/ui/carousel.jsx", "components/ui/chart.jsx", "components/ui/checkbox.jsx", "components/ui/collapsible.jsx", "components/ui/command.jsx", "components/ui/context-menu.jsx", "components/ui/dialog.jsx", "components/ui/drawer.jsx", "components/ui/dropdown-menu.jsx", "components/ui/form.jsx", "components/ui/hover-card.jsx", "components/ui/input-otp.jsx", "components/ui/input.jsx", "components/ui/label.jsx", "components/ui/menubar.jsx", "components/ui/navigation-menu.jsx", "components/ui/pagination.jsx", "components/ui/popover.jsx", "components/ui/progress.jsx", "components/ui/radio-group.jsx", "components/ui/resizable.jsx", "components/ui/scroll-area.jsx", "components/ui/select.jsx", "components/ui/separator.jsx", "components/ui/sheet.jsx", "components/ui/sidebar.jsx", "components/ui/skeleton.jsx", "components/ui/slider.jsx", "components/ui/sonner.jsx", "components/ui/switch.jsx", "components/ui/table.jsx", "components/ui/tabs.jsx", "components/ui/textarea.jsx", "components/ui/toast.jsx", "components/ui/toaster.jsx", "components/ui/toggle-group.jsx", "components/ui/toggle.jsx", "components/ui/tooltip.jsx", "components/ui/use-mobile.jsx", "components/ui/use-toast.js", "components/blog-preview.jsx", "components/brand-carousel.jsx", "components/featured-cars.jsx", "components/footer.jsx", "components/header.jsx", "components/hero-section.jsx", "components/language-selector.jsx", "components/mobile-app-section.jsx", "components/search-section.jsx", "components/stats-section.jsx", "components/testimonials-section.jsx", "components/theme-provider.jsx", "components/theme-toggle.jsx"],
+  "exclude": ["node_modules"]
+}
